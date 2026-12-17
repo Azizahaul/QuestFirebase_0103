@@ -52,6 +52,7 @@ dependencies {
     implementation(libs.firebase.firestore)
     implementation(libs.firebase.analytics)
     implementation(libs.coroutines.play.services)
+    implementation("androidx.compose.material:material-icons-extended")
     // navigasi
     implementation(libs.navigation.compose)
     // viewmodel
